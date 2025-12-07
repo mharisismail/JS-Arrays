@@ -118,8 +118,8 @@
 // Solution No 20
 
 
-let num1 = [2,4,6,8,10];
-let num2 = [1,3,5,7,9,];
-let total= num1.concat(num2);
-console.log(total.reverse());
+// let num1 = [2,4,6,8,10];
+// let num2 = [1,3,5,7,9,];
+// let total= num1.concat(num2);
+// console.log(total.reverse());
 
